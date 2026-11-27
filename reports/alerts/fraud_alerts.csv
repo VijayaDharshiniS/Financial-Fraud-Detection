@@ -1,0 +1,5 @@
+Transaction_Time,Fraud_Probability,Risk_Level,Model_Decision,Alert
+2026-11-27 20:35:29,56.04,MEDIUM RISK,Unknown,Warning: Transaction requires manual review.
+2026-11-27 20:39:51,62.6,MEDIUM RISK,Potential Fraud,Manual review recommended
+2026-11-27 20:44:04,55.62,MEDIUM RISK,Potential Fraud,Manual review recommended
+2026-11-27 20:45:20,44.36,MEDIUM RISK,Not Flagged as Fraud,Manual review recommended
